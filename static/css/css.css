@@ -1,4 +1,3 @@
-
 /* ========================================
    ASSOCIAÇÃO CABO ROCHA
    NOVA IDENTIDADE VISUAL
@@ -7,8 +6,6 @@
 /* ========================================
    1. CORES E TIPOGRAFIA
    ======================================== */
-
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700;800&display=swap');
 
 :root {
     /* Paleta oficial */
@@ -21,13 +18,6 @@
     /* Cores auxiliares */
     --branco: #FFFFFF;
     --borda: #DED5CE;
-
-    /* Compatibilidade com as classes antigas */
-    --marrom: var(--terra);
-    --verde: var(--azul);
-    --bege: var(--creme);
-    --amarelo: var(--ouro);
-    --texto: var(--noite);
 
     /* Tipografia */
     --fonte-titulo: 'DM Sans', sans-serif;
@@ -133,10 +123,6 @@ p {
     color: var(--creme);
 }
 
-.bg-bege {
-    background-color: var(--creme) !important;
-}
-
 .bg-creme {
     background-color: var(--creme) !important;
 }
@@ -146,7 +132,7 @@ p {
     color: var(--branco);
 }
 
-.bg-amarelo {
+.bg-ouro {
     background-color: var(--ouro) !important;
     color: var(--noite);
 }
@@ -179,6 +165,8 @@ p {
 }
 
 .navbar-brand img {
+    height: 70px !important;
+    width: auto;
     object-fit: contain;
 }
 
@@ -355,14 +343,24 @@ header.bg-terra p {
     margin-left: 5px;
 }
 
-
 /* ========================================
    10. BOTÕES
    ======================================== */
 
 /* Botão principal */
 
-.btn-turquesa {
+.btn.btn-primario,
+.btn-primario {
+    --bs-btn-color: var(--creme);
+    --bs-btn-bg: var(--terra);
+    --bs-btn-border-color: var(--terra);
+    --bs-btn-hover-color: var(--noite);
+    --bs-btn-hover-bg: var(--ouro);
+    --bs-btn-hover-border-color: var(--ouro);
+    --bs-btn-active-color: var(--noite);
+    --bs-btn-active-bg: var(--ouro);
+    --bs-btn-active-border-color: var(--ouro);
+
     background-color: var(--terra);
     color: var(--creme);
 
@@ -377,7 +375,8 @@ header.bg-terra p {
     transition: 0.2s ease;
 }
 
-.btn-turquesa:hover {
+.btn.btn-primario:hover,
+.btn-primario:hover {
     background-color: var(--ouro);
     border-color: var(--ouro);
     color: var(--noite);
@@ -386,7 +385,19 @@ header.bg-terra p {
 
 /* Botão secundário */
 
-.btn-outline-dark {
+.btn.btn-secundario,
+.btn-secundario {
+    --bs-btn-color: var(--terra);
+    --bs-btn-bg: transparent;
+    --bs-btn-border-color: var(--terra);
+    --bs-btn-hover-color: var(--noite);
+    --bs-btn-hover-bg: var(--ouro);
+    --bs-btn-hover-border-color: var(--ouro);
+    --bs-btn-active-color: var(--noite);
+    --bs-btn-active-bg: var(--ouro);
+    --bs-btn-active-border-color: var(--ouro);
+
+    background-color: transparent;
     color: var(--terra);
 
     border: 2px solid var(--terra);
@@ -398,16 +409,28 @@ header.bg-terra p {
     transition: 0.2s ease;
 }
 
-.btn-outline-dark:hover {
+.btn.btn-secundario:hover,
+.btn-secundario:hover {
     background-color: var(--ouro);
     border-color: var(--ouro);
     color: var(--noite);
 }
 
 
-/* Botão dourado */
+/* Botão destaque */
 
-.btn-amarelo {
+.btn.btn-destaque,
+.btn-destaque {
+    --bs-btn-color: var(--noite);
+    --bs-btn-bg: var(--ouro);
+    --bs-btn-border-color: var(--ouro);
+    --bs-btn-hover-color: var(--creme);
+    --bs-btn-hover-bg: var(--terra);
+    --bs-btn-hover-border-color: var(--terra);
+    --bs-btn-active-color: var(--creme);
+    --bs-btn-active-bg: var(--terra);
+    --bs-btn-active-border-color: var(--terra);
+
     background-color: var(--ouro);
     color: var(--noite);
 
@@ -420,18 +443,17 @@ header.bg-terra p {
     transition: 0.2s ease;
 }
 
-.btn-amarelo:hover {
+.btn.btn-destaque:hover,
+.btn-destaque:hover {
     background-color: var(--terra);
     border-color: var(--terra);
     color: var(--creme);
 }
-
-
 /* ========================================
    11. CARDS E PROJETOS
    ======================================== */
 
-.card-custom {
+.card-padrao {
     height: 100%;
     overflow: hidden;
 
@@ -443,7 +465,7 @@ header.bg-terra p {
     transition: 0.25s ease;
 }
 
-.card-custom:hover {
+.card-padrao:hover {
     border-color: var(--ouro);
 
     box-shadow: 0 5px 16px rgba(43, 26, 20, 0.10);
@@ -451,17 +473,17 @@ header.bg-terra p {
     transform: translateY(-3px);
 }
 
-.card-custom h3,
-.card-custom h4,
-.card-custom h5 {
+.card-padrao h3,
+.card-padrao h4,
+.card-padrao h5 {
     color: var(--terra);
 }
 
-.card-custom p {
+.card-padrao p {
     color: var(--noite);
 }
 
-.card-custom img {
+.card-padrao img {
     max-width: 100%;
 }
 
@@ -470,7 +492,7 @@ header.bg-terra p {
    12. PUBLICAÇÕES E NOTÍCIAS
    ======================================== */
 
-.box-post {
+.card-publicacao {
     padding: 22px;
     margin-bottom: 20px;
 
@@ -482,12 +504,12 @@ header.bg-terra p {
     transition: 0.2s ease;
 }
 
-.box-post:hover {
+.card-publicacao:hover {
     border-color: var(--ouro);
 }
 
-.box-post h2,
-.box-post h3 {
+.card-publicacao h2,
+.card-publicacao h3 {
     color: var(--terra);
 }
 
@@ -528,7 +550,7 @@ header.bg-terra p {
    14. DESTAQUES
    ======================================== */
 
-.destaque-amarelo {
+.destaque-ouro {
     display: inline-block;
 
     padding: 5px 10px;
@@ -540,7 +562,7 @@ header.bg-terra p {
     font-weight: 700;
 }
 
-.destaque-verde {
+.destaque-azul {
     color: var(--azul);
     font-weight: 700;
 }
@@ -593,17 +615,48 @@ header.bg-terra p {
     background-color: var(--terra);
 }
 
-.carousel-control-prev-icon,
-.carousel-control-next-icon {
-    background-color: var(--terra);
-    border-radius: 50%;
-}
-
 .carousel-control-prev,
 .carousel-control-next {
-    width: 8%;
+    width: 6%;
+    opacity: 1;
 }
 
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    width: 44px;
+    height: 44px;
+    background-color: var(--branco);
+    border: 2px solid var(--terra);
+    border-radius: 50%;
+    background-size: 45% 45%;
+    background-repeat: no-repeat;
+    background-position: center;
+    box-shadow: 0 4px 10px rgba(43, 26, 20, 0.12);
+    transition: 0.2s ease;
+}
+
+.carousel-control-prev-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%237F3F25'%3e%3cpath d='M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0z'/%3e%3c/svg%3e");
+}
+
+.carousel-control-next-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%237F3F25'%3e%3cpath d='M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e");
+}
+
+.carousel-control-prev:hover .carousel-control-prev-icon,
+.carousel-control-next:hover .carousel-control-next-icon {
+    background-color: var(--ouro);
+    border-color: var(--ouro);
+    transform: scale(1.08);
+}
+
+.carousel-control-prev:hover .carousel-control-prev-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%232B1A14'%3e%3cpath d='M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0z'/%3e%3c/svg%3e");
+}
+
+.carousel-control-next:hover .carousel-control-next-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%232B1A14'%3e%3cpath d='M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e");
+}
 
 /* ========================================
    17. RODAPÉ
@@ -708,7 +761,7 @@ footer p {
         box-shadow: none;
     }
 
-    .box-post {
+    .card-publicacao {
         padding: 16px;
     }
 

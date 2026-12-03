@@ -1,15 +1,13 @@
-
 <!DOCTYPE html>
 <html lang="pt-br">
 <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <script src="https://unpkg.com/@sveltia/cms/dist/sveltia-cms.js"></script>
   <link rel="icon" type="image/x-icon" href="/img/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-  <title>Cabo Rocha</title>
+  <title>ONG Cabo Rocha</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="css/css.css">
 	<meta name="generator" content="Hugo 0.170.1">
@@ -20,10 +18,9 @@
     <div class="container">
       <a class="navbar-brand d-flex align-items-center gap-3" href="/">
         <img src="/img/logo.png" alt="Logo ACBR" height="55">
-
       </a>
       <div class="ms-auto">
-        <a href="/doar/" class="btn btn-turquesa btn-sm fw-bold">
+        <a href="/doar/" class="btn btn-primario btn-sm fw-bold">
           Quero Doar
         </a>
       </div>
@@ -50,9 +47,9 @@
             </details>
           </div>
         </details>
-        <a href="/historia/" class="menu-link">História</a>
+        <a href="/historia/" class="menu-link">Quem Somos</a>
       </div>
-      <a href="/contato/" class="menu-link-direita ms-auto">Contato</a>
+      <a href="#footer" class="menu-link-direita ms-auto">Contato</a>
     </div>
   </nav>
 
@@ -72,7 +69,7 @@
     <section class="mb-5">
       <div class="d-flex justify-content-between align-items-center mb-4 flex-wrap gap-3">
         <h2 class="fw-bold text-terra mb-0">Fique por dentro</h2>
-        <a href="/posts/" class="btn btn-turquesa btn-sm fw-bold">
+        <a href="/posts/" class="btn btn-primario btn-sm fw-bold">
           Ver todas as publicações
         </a>
       </div>
@@ -80,7 +77,7 @@
       <div class="row g-4">
         
         <div class="col-md-4">
-          <div class="card h-100 card-custom p-3">
+          <div class="card h-100 card-padrao p-3">
             
             <div class="card-body p-0 d-flex flex-column">
               <small class="text-muted">28/11/2026</small>
@@ -90,7 +87,7 @@
               <p class="card-text small">
                 Lorem ipsum dolor sit amet, consectetur adipiscing elit.
               </p>
-              <a href="/posts/noticia_1/" class="btn btn-turquesa btn-sm mt-auto align-self-start">
+              <a href="/posts/noticia_1/" class="btn btn-primario btn-sm mt-auto align-self-start">
                 Ler mais
               </a>
             </div>
@@ -98,7 +95,7 @@
         </div>
         
         <div class="col-md-4">
-          <div class="card h-100 card-custom p-3">
+          <div class="card h-100 card-padrao p-3">
             
             <div class="card-body p-0 d-flex flex-column">
               <small class="text-muted">21/11/2026</small>
@@ -108,7 +105,7 @@
               <p class="card-text small">
                 Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
               </p>
-              <a href="/posts/noticia_2/" class="btn btn-turquesa btn-sm mt-auto align-self-start">
+              <a href="/posts/noticia_2/" class="btn btn-primario btn-sm mt-auto align-self-start">
                 Ler mais
               </a>
             </div>
@@ -116,7 +113,7 @@
         </div>
         
         <div class="col-md-4">
-          <div class="card h-100 card-custom p-3">
+          <div class="card h-100 card-padrao p-3">
             
             <div class="card-body p-0 d-flex flex-column">
               <small class="text-muted">14/11/2026</small>
@@ -126,7 +123,7 @@
               <p class="card-text small">
                 Quis nostrud exercitation ullamco laboris nisi ut aliquip.
               </p>
-              <a href="/posts/noticia_3/" class="btn btn-turquesa btn-sm mt-auto align-self-start">
+              <a href="/posts/noticia_3/" class="btn btn-primario btn-sm mt-auto align-self-start">
                 Ler mais
               </a>
             </div>
@@ -145,28 +142,23 @@
       <div id="carrosselProjetos" class="carousel slide" data-bs-ride="false">
         <div class="carousel-indicators">
           <button type="button" data-bs-target="#carrosselProjetos" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Cozinha"></button>
-
           <button type="button" data-bs-target="#carrosselProjetos" data-bs-slide-to="1" aria-label="Horta"></button>
-
           <button type="button" data-bs-target="#carrosselProjetos" data-bs-slide-to="2" aria-label="Pandorga"></button>
-
           <button type="button" data-bs-target="#carrosselProjetos" data-bs-slide-to="3" aria-label="Pandorginha"></button>
-
           <button type="button" data-bs-target="#carrosselProjetos" data-bs-slide-to="4" aria-label="Jiu Jitsu"></button>
-
           <button type="button" data-bs-target="#carrosselProjetos" data-bs-slide-to="5" aria-label="Bicicleta"></button>
-
         </div>
+
         <div class="carousel-inner">
           <div class="carousel-item active">
-            <div class="card card-custom mx-auto mb-5" style="max-width: 700px;">
+            <div class="card card-padrao mx-auto mb-5" style="max-width: 700px;">
               <img src="/img/projetos/cozinha.jpg" class="card-img-top" alt="Projeto Cozinha" style="height: 300px; object-fit: cover;">
               <div class="card-body text-center p-4">
                 <h3 class="fw-bold text-terra">Cozinha</h3>
                 <p>
                   Um espaço de acolhimento, alimentação e convivência, fortalecendo os laços comunitários.
                 </p>
-                <a href="/cozinha/" class="btn btn-turquesa btn-sm fw-bold">
+                <a href="/cozinha/" class="btn btn-primario btn-sm fw-bold">
                   Conheça o projeto
                 </a>
               </div>
@@ -174,30 +166,29 @@
           </div>
 
           <div class="carousel-item">
-            <div class="card card-custom mx-auto mb-5" style="max-width: 700px;">
+            <div class="card card-padrao mx-auto mb-5" style="max-width: 700px;">
               <img src="/img/projetos/horta.jpg" class="card-img-top" alt="Projeto Horta" style="height: 300px; object-fit: cover;">
               <div class="card-body text-center p-4">
                 <h3 class="fw-bold text-terra">Horta</h3>
                 <p>
                   Incentivando a agroecologia urbana, o cultivo de alimentos e o cuidado com o meio ambiente.
                 </p>
-                <a href="/horta/" class="btn btn-turquesa btn-sm fw-bold">
+                <a href="/horta/" class="btn btn-primario btn-sm fw-bold">
                   Conheça o projeto
                 </a>
               </div>
             </div>
           </div>
 
-
           <div class="carousel-item">
-            <div class="card card-custom mx-auto mb-5" style="max-width: 700px;">
+            <div class="card card-padrao mx-auto mb-5" style="max-width: 700px;">
               <img src="/img/projetos/pandorga.jpg" class="card-img-top" alt="Projeto Pandorga" style="height: 300px; object-fit: cover;">
               <div class="card-body text-center p-4">
                 <h3 class="fw-bold text-terra">Pandorga</h3>
                 <p>
                   Um projeto voltado à convivência, ao aprendizado e ao desenvolvimento de crianças e jovens.
                 </p>
-                <a href="/pandorga/" class="btn btn-turquesa btn-sm fw-bold">
+                <a href="/pandorga/" class="btn btn-primario btn-sm fw-bold">
                   Conheça o projeto
                 </a>
               </div>
@@ -205,30 +196,29 @@
           </div>
 
           <div class="carousel-item">
-            <div class="card card-custom mx-auto mb-5" style="max-width: 700px;">
+            <div class="card card-padrao mx-auto mb-5" style="max-width: 700px;">
               <img src="/img/projetos/pandorginha.jpg" class="card-img-top" alt="Projeto Pandorginha" style="height: 300px; object-fit: cover;">
               <div class="card-body text-center p-4">
                 <h3 class="fw-bold text-terra">Pandorginha</h3>
                 <p>
                   Um espaço de atividades, integração e experiências para os pequenos da comunidade.
                 </p>
-                <a href="/pandorginha/" class="btn btn-turquesa btn-sm fw-bold">
+                <a href="/pandorginha/" class="btn btn-primario btn-sm fw-bold">
                   Conheça o projeto
                 </a>
               </div>
             </div>
-
           </div>
 
           <div class="carousel-item">
-            <div class="card card-custom mx-auto mb-5" style="max-width: 700px;">
+            <div class="card card-padrao mx-auto mb-5" style="max-width: 700px;">
               <img src="/img/projetos/jiu-jitsu.jpg" class="card-img-top" alt="Projeto Jiu Jitsu" style="height: 300px; object-fit: cover;">
               <div class="card-body text-center p-4">
                 <h3 class="fw-bold text-terra">Jiu Jitsu</h3>
                 <p>
                   Incentivando a prática esportiva, a disciplina, o respeito e a integração entre os participantes.
                 </p>
-                <a href="/jiu-jitsu/" class="btn btn-turquesa btn-sm fw-bold">
+                <a href="/jiu-jitsu/" class="btn btn-primario btn-sm fw-bold">
                   Conheça o projeto
                 </a>
               </div>
@@ -236,26 +226,27 @@
           </div>
 
           <div class="carousel-item">
-            <div class="card card-custom mx-auto mb-5" style="max-width: 700px;">
+            <div class="card card-padrao mx-auto mb-5" style="max-width: 700px;">
               <img src="/img/projetos/bicicleta.jpg" class="card-img-top" alt="Projeto Bicicleta" style="height: 300px; object-fit: cover;">
               <div class="card-body text-center p-4">
                 <h3 class="fw-bold text-terra">Bicicleta</h3>
                 <p>
                   Promovendo o esporte, a mobilidade e novas oportunidades por meio do uso da bicicleta.
                 </p>
-                <a href="/bicicleta/" class="btn btn-turquesa btn-sm fw-bold">
+                <a href="/bicicleta/" class="btn btn-primario btn-sm fw-bold">
                   Conheça o projeto
                 </a>
               </div>
             </div>
           </div>
         </div>
+
         <button class="carousel-control-prev" type="button" data-bs-target="#carrosselProjetos" data-bs-slide="prev">
-          <span class="carousel-control-prev-icon bg-dark rounded-circle p-3" aria-hidden="true"></span>
+          <span class="carousel-control-prev-icon rounded-circle p-3" aria-hidden="true"></span>
           <span class="visually-hidden">Anterior</span>
         </button>
         <button class="carousel-control-next" type="button" data-bs-target="#carrosselProjetos" data-bs-slide="next">
-          <span class="carousel-control-next-icon bg-dark rounded-circle p-3" aria-hidden="true"></span>
+          <span class="carousel-control-next-icon rounded-circle p-3" aria-hidden="true"></span>
           <span class="visually-hidden">Próximo</span>
         </button>
       </div>
@@ -264,7 +255,7 @@
   </main>
 
 
-  <footer class="bg-white border-top py-4 mt-5">
+  <footer class="bg-white border-top py-4 mt-5" id="footer">
     <div class="container">
       <div class="row g-4 align-items-start">
 
