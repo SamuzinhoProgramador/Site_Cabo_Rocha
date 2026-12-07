@@ -1,4 +1,4 @@
-baseURL = "https://site-cabo-rocha.netlify.net/" #substituir depois
+baseURL = "https://cabo-rocha.samuelbomfimbordin.workers.dev/" #substituir depois
 locale = "pt-br"
 title = "Cabo Rocha"
 

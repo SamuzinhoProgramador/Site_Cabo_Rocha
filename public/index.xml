@@ -10,6 +10,50 @@
 		
 		
 		
+			<lastBuildDate>Sat, 28 Nov 2026 10:00:00 -0300</lastBuildDate>
+		
 			<atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Lorem ipsum dolor sit amet</title>
+				<link>http://localhost:1313/posts/noticia_1/</link>
+				<pubDate>Sat, 28 Nov 2026 10:00:00 -0300</pubDate>
+				<guid>http://localhost:1313/posts/noticia_1/</guid>
+				<description>&lt;p&gt;Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.&lt;/p&gt;&#xA;&lt;p&gt;Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.&lt;/p&gt;&#xA;&lt;p&gt;Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Consectetur adipiscing elit</title>
+				<link>http://localhost:1313/posts/noticia_2/</link>
+				<pubDate>Sat, 21 Nov 2026 14:30:00 -0300</pubDate>
+				<guid>http://localhost:1313/posts/noticia_2/</guid>
+				<description>&lt;p&gt;Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.&lt;/p&gt;&#xA;&lt;p&gt;Nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Ut enim ad minim veniam</title>
+				<link>http://localhost:1313/posts/noticia_3/</link>
+				<pubDate>Sat, 14 Nov 2026 09:00:00 -0300</pubDate>
+				<guid>http://localhost:1313/posts/noticia_3/</guid>
+				<description>&lt;p&gt;Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.&lt;/p&gt;&#xA;&lt;p&gt;Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Duis aute irure dolor</title>
+				<link>http://localhost:1313/posts/noticia_4/</link>
+				<pubDate>Sat, 07 Nov 2026 16:00:00 -0300</pubDate>
+				<guid>http://localhost:1313/posts/noticia_4/</guid>
+				<description>&lt;p&gt;Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.&lt;/p&gt;&#xA;&lt;p&gt;Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Excepteur sint occaecat</title>
+				<link>http://localhost:1313/posts/noticia_5/</link>
+				<pubDate>Sat, 31 Oct 2026 11:30:00 -0300</pubDate>
+				<guid>http://localhost:1313/posts/noticia_5/</guid>
+				<description>&lt;p&gt;Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.&lt;/p&gt;&#xA;&lt;p&gt;Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Tempor incididunt ut labore</title>
+				<link>http://localhost:1313/posts/noticia_6/</link>
+				<pubDate>Sat, 24 Oct 2026 13:00:00 -0300</pubDate>
+				<guid>http://localhost:1313/posts/noticia_6/</guid>
+				<description>&lt;p&gt;Nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.&lt;/p&gt;&#xA;&lt;p&gt;Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.&lt;/p&gt;</description>
+			</item>
 	</channel>
 </rss>

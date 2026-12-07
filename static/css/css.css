@@ -1,229 +1,776 @@
+/* ========================================
+   ASSOCIAÇÃO CABO ROCHA
+   NOVA IDENTIDADE VISUAL
+   ======================================== */
 
 /* ========================================
-   CONFIGURAÇÕES GERAIS
-======================================== */
+   1. CORES E TIPOGRAFIA
+   ======================================== */
+
+:root {
+    /* Paleta oficial */
+    --terra: #7F3F25;
+    --ouro: #FBB63A;
+    --azul: #1E4E9C;
+    --creme: #F6F2EE;
+    --noite: #2B1A14;
+
+    /* Cores auxiliares */
+    --branco: #FFFFFF;
+    --borda: #DED5CE;
+
+    /* Tipografia */
+    --fonte-titulo: 'DM Sans', sans-serif;
+    --fonte-texto: 'DM Sans', sans-serif;
+}
+
+
+/* ========================================
+   2. CONFIGURAÇÕES GERAIS
+   ======================================== */
 
 * {
-    font-family: 'Trebuchet MS', 'Lucida Sans Unicode',
-        'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
 }
 
 body {
-    width: 100%;
-    min-height: 100dvh;
+    margin: 0;
+    min-height: 100vh;
+
     display: flex;
     flex-direction: column;
 
-    background-color: #F6F2EA;
-    color: #2B2118;
+    background-color: var(--creme);
+    color: var(--noite);
+
+    font-family: var(--fonte-texto);
+    font-size: 16px;
 }
 
 main {
-    display: flex;
-    flex-direction: column;
-    flex: 1; /*stretch mas o firefox n gosta;  fah*/
+    flex: 1;
+}
+
+a {
+    color: var(--terra);
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+a:hover {
+    color: var(--azul);
+}
+
+img {
+    max-width: 100%;
+}
+
+button {
+    font-family: var(--fonte-texto);
 }
 
 
 /* ========================================
-   CORES E UTILITÁRIOS
-======================================== */
+   3. TIPOGRAFIA
+   ======================================== */
 
-.bg-terra {
-    background-color: #5C3A21;
-    color: #F6F2EA;
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: var(--noite);
+    font-family: var(--fonte-titulo);
+    font-weight: 700;
+}
+
+h1 {
+    font-weight: 800;
+}
+
+p {
+    line-height: 1.7;
 }
 
 .text-terra {
-    color: #5C3A21;
+    color: var(--terra) !important;
+}
+
+.text-ouro {
+    color: var(--ouro) !important;
+}
+
+.text-azul {
+    color: var(--azul) !important;
+}
+
+.text-noite {
+    color: var(--noite) !important;
 }
 
 
 /* ========================================
-   BARRA DE NAVEGAÇÃO
-======================================== */
+   4. FUNDOS E CORES
+   ======================================== */
+
+.bg-terra {
+    background-color: var(--terra) !important;
+    color: var(--creme);
+}
+
+.bg-creme {
+    background-color: var(--creme) !important;
+}
+
+.bg-azul {
+    background-color: var(--azul) !important;
+    color: var(--branco);
+}
+
+.bg-ouro {
+    background-color: var(--ouro) !important;
+    color: var(--noite);
+}
+
+.bg-noite {
+    background-color: var(--noite) !important;
+    color: var(--creme);
+}
+
+.bg-branco {
+    background-color: var(--branco) !important;
+}
+
+
+/* ========================================
+   5. CABEÇALHO PRINCIPAL
+   ======================================== */
+
+.navbar {
+    background-color: var(--branco) !important;
+    border-bottom: 1px solid var(--borda);
+}
+
+.navbar-brand {
+    color: var(--terra) !important;
+}
+
+.navbar-brand span {
+    color: var(--terra) !important;
+}
+
+.navbar-brand img {
+    height: 70px !important;
+    width: auto;
+    object-fit: contain;
+}
+
+header {
+    position: relative;
+}
+
+header .container {
+    position: relative;
+    z-index: 1;
+}
+
+header.bg-terra {
+    background-color: var(--terra) !important;
+    color: var(--creme);
+}
+
+header.bg-terra h1,
+header.bg-terra h2 {
+    color: var(--creme);
+}
+
+header.bg-terra p {
+    color: var(--creme);
+}
+
+
+/* ========================================
+   6. MENU DE NAVEGAÇÃO
+   ======================================== */
 
 .menu-links {
-    background-color: #F6F2EA;
-    border-bottom: 1px solid #D5C5B3;
+    position: relative;
+    z-index: 1000;
+
+    background-color: var(--creme);
+    border-bottom: 1px solid var(--borda);
+
+    padding: 10px 0;
+}
+
+.menu-links .container {
+    padding-left: 28px;
+    padding-right: 28px;
 }
 
 .menu-link,
-.menu-link-direita,
-.menu-dropdown summary,
-.menu-subdropdown summary {
-    color: #5C3A21;
-    font-weight: bold;
-    text-decoration: none;
-    cursor: pointer;
-    list-style: none;
-    padding: 15px 20px;
+.menu-link-direita {
+    display: inline-block;
+
+    padding: 9px 14px;
+
+    color: var(--terra);
+
+    font-family: var(--fonte-texto);
+    font-weight: 700;
+
+    border-radius: 6px;
+
     transition: 0.2s ease;
 }
 
 .menu-link:hover,
-.menu-link-direita:hover,
-.menu-dropdown summary:hover,
-.menu-subdropdown summary:hover {
-    background-color: #ffbf00;
-    color: #F6F2EA;
+.menu-link-direita:hover {
+    color: var(--noite);
+    background-color: var(--ouro);
 }
 
-/* Remove indicadores padrão */
+
+/* ========================================
+   7. MENU DROPDOWN
+   ======================================== */
+
+.menu-dropdown,
+.menu-subdropdown {
+    position: relative;
+}
+
+.menu-dropdown summary,
+.menu-subdropdown summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+
+    padding: 9px 14px;
+
+    color: var(--terra);
+    font-weight: 700;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+    list-style: none;
+
+    transition: 0.2s ease;
+}
+
 .menu-dropdown summary::-webkit-details-marker,
 .menu-subdropdown summary::-webkit-details-marker {
     display: none;
 }
 
-/* Indicador do dropdown */
-.menu-dropdown > summary::after {
-    content: " ▾";
+.menu-dropdown summary::after {
+    content: "⌄";
+    font-size: 14px;
+}
+
+.menu-dropdown summary:hover,
+.menu-subdropdown summary:hover {
+    background-color: var(--ouro);
+    color: var(--noite);
 }
 
 
 /* ========================================
-   DROPDOWN PRINCIPAL
-======================================== */
+   8. CONTEÚDO DO DROPDOWN
+   ======================================== */
 
-.menu-dropdown {
-    position: relative;
-}
-
-.menu-dropdown-content {
+.menu-dropdown-content,
+.menu-subcontent {
     position: absolute;
+
     top: 100%;
     left: 0;
-    min-width: 210px;
-    background-color: #F6F2EA;
-    border: 1px solid #D5C5B3;
-    z-index: 1000;
+
+    min-width: 190px;
+    padding: 7px;
+
+    background-color: var(--branco);
+
+    border: 1px solid var(--borda);
+    border-radius: 8px;
+
+    box-shadow: 0 5px 15px rgba(43, 26, 20, 0.12);
 }
 
-.menu-dropdown-content > a,
-.menu-subcontent > a {
+.menu-dropdown-content a,
+.menu-subcontent a {
     display: block;
-    padding: 11px 16px;
-    color: #5C3A21;
-    text-decoration: none;
+
+    padding: 9px 12px;
+
+    color: var(--terra);
+    font-size: 14px;
+
+    border-radius: 5px;
+
     transition: 0.2s ease;
 }
 
-.menu-dropdown-content > a:hover,
-.menu-subcontent > a:hover {
-    background-color: #ffbf00;
-    color: #F6F2EA;
+.menu-dropdown-content a:hover,
+.menu-subcontent a:hover {
+    background-color: var(--ouro);
+    color: var(--noite);
 }
 
 
 /* ========================================
-   SUBMENU DE ESPORTE
-======================================== */
+   9. SUBMENU DE ESPORTE
+   ======================================== */
 
-.menu-subdropdown {
-    position: relative;
+.menu-subdropdown summary {
+    width: 100%;
 }
 
-.menu-subdropdown > summary span {
-    float: right;
+.menu-subdropdown summary span {
+    font-size: 18px;
 }
 
 .menu-subcontent {
-    position: absolute;
     top: 0;
     left: 100%;
-    min-width: 170px;
-    background-color: #F6F2EA;
-    border: 1px solid #D5C5B3;
-    z-index: 1001;
+    margin-left: 5px;
 }
 
-
 /* ========================================
-   BOTÕES
-======================================== */
+   10. BOTÕES
+   ======================================== */
 
-.btn-turquesa,
-.btn-outline-dark {
-    background-color: #ffbf00;
-    color: #fff;
-    border: 1px solid #D5C5B3;
+/* Botão principal */
+
+.btn.btn-primario,
+.btn-primario {
+    --bs-btn-color: var(--creme);
+    --bs-btn-bg: var(--terra);
+    --bs-btn-border-color: var(--terra);
+    --bs-btn-hover-color: var(--noite);
+    --bs-btn-hover-bg: var(--ouro);
+    --bs-btn-hover-border-color: var(--ouro);
+    --bs-btn-active-color: var(--noite);
+    --bs-btn-active-bg: var(--ouro);
+    --bs-btn-active-border-color: var(--ouro);
+
+    background-color: var(--terra);
+    color: var(--creme);
+
+    border: 2px solid var(--terra);
+    border-radius: 7px;
+
+    padding: 9px 18px;
+
+    font-family: var(--fonte-texto);
+    font-weight: 700;
+
     transition: 0.2s ease;
 }
 
-.btn-turquesa:hover,
-.btn-outline-dark:hover {
-    background-color: #5C3A21;
-    color: #D5C5B3;
-    border-color: #D5C5B3;
+.btn.btn-primario:hover,
+.btn-primario:hover {
+    background-color: var(--ouro);
+    border-color: var(--ouro);
+    color: var(--noite);
+}
+
+
+/* Botão secundário */
+
+.btn.btn-secundario,
+.btn-secundario {
+    --bs-btn-color: var(--terra);
+    --bs-btn-bg: transparent;
+    --bs-btn-border-color: var(--terra);
+    --bs-btn-hover-color: var(--noite);
+    --bs-btn-hover-bg: var(--ouro);
+    --bs-btn-hover-border-color: var(--ouro);
+    --bs-btn-active-color: var(--noite);
+    --bs-btn-active-bg: var(--ouro);
+    --bs-btn-active-border-color: var(--ouro);
+
+    background-color: transparent;
+    color: var(--terra);
+
+    border: 2px solid var(--terra);
+    border-radius: 7px;
+
+    padding: 9px 18px;
+    font-weight: 700;
+
+    transition: 0.2s ease;
+}
+
+.btn.btn-secundario:hover,
+.btn-secundario:hover {
+    background-color: var(--ouro);
+    border-color: var(--ouro);
+    color: var(--noite);
+}
+
+
+/* Botão destaque */
+
+.btn.btn-destaque,
+.btn-destaque {
+    --bs-btn-color: var(--noite);
+    --bs-btn-bg: var(--ouro);
+    --bs-btn-border-color: var(--ouro);
+    --bs-btn-hover-color: var(--creme);
+    --bs-btn-hover-bg: var(--terra);
+    --bs-btn-hover-border-color: var(--terra);
+    --bs-btn-active-color: var(--creme);
+    --bs-btn-active-bg: var(--terra);
+    --bs-btn-active-border-color: var(--terra);
+
+    background-color: var(--ouro);
+    color: var(--noite);
+
+    border: 2px solid var(--ouro);
+    border-radius: 7px;
+
+    padding: 9px 18px;
+    font-weight: 700;
+
+    transition: 0.2s ease;
+}
+
+.btn.btn-destaque:hover,
+.btn-destaque:hover {
+    background-color: var(--terra);
+    border-color: var(--terra);
+    color: var(--creme);
+}
+/* ========================================
+   11. CARDS E PROJETOS
+   ======================================== */
+
+.card-padrao {
+    height: 100%;
+    overflow: hidden;
+
+    background-color: var(--branco);
+
+    border: 1px solid var(--borda);
+    border-radius: 10px;
+
+    transition: 0.25s ease;
+}
+
+.card-padrao:hover {
+    border-color: var(--ouro);
+
+    box-shadow: 0 5px 16px rgba(43, 26, 20, 0.10);
+
+    transform: translateY(-3px);
+}
+
+.card-padrao h3,
+.card-padrao h4,
+.card-padrao h5 {
+    color: var(--terra);
+}
+
+.card-padrao p {
+    color: var(--noite);
+}
+
+.card-padrao img {
+    max-width: 100%;
 }
 
 
 /* ========================================
-   CARDS E PUBLICAÇÕES
-======================================== */
+   12. PUBLICAÇÕES E NOTÍCIAS
+   ======================================== */
 
-.card-custom,
-.box-post {
-    background-color: #FFFDF9;
-    border: 2px solid #D5C5B3;
+.card-publicacao {
+    padding: 22px;
+    margin-bottom: 20px;
+
+    background-color: var(--branco);
+
+    border: 1px solid var(--borda);
+    border-radius: 10px;
+
+    transition: 0.2s ease;
 }
 
-.card-custom {
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
+.card-publicacao:hover {
+    border-color: var(--ouro);
 }
 
-.card-custom:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 5px 15px rgba(92, 58, 33, 0.12);
+.card-publicacao h2,
+.card-publicacao h3 {
+    color: var(--terra);
 }
 
 
 /* ========================================
-   CONTEÚDO DE TEXTO
-======================================== */
+   13. CONTEÚDO DE TEXTO
+   ======================================== */
+
+.conteudo-texto {
+    color: var(--noite);
+
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.conteudo-texto h2,
+.conteudo-texto h3,
+.conteudo-texto h4 {
+    color: var(--terra);
+
+    margin-top: 28px;
+    margin-bottom: 14px;
+}
 
 .conteudo-texto img {
+    display: block;
+
     max-width: 100%;
     height: auto;
+
+    margin: 22px auto;
+
     border-radius: 8px;
-    margin: 1rem 0;
 }
 
 
 /* ========================================
-   RESPONSIVIDADE
-======================================== */
+   14. DESTAQUES
+   ======================================== */
 
-/* Tablets e celulares */
+.destaque-ouro {
+    display: inline-block;
+
+    padding: 5px 10px;
+
+    background-color: var(--ouro);
+    color: var(--noite);
+
+    border-radius: 5px;
+    font-weight: 700;
+}
+
+.destaque-azul {
+    color: var(--azul);
+    font-weight: 700;
+}
+
+.linha-destaque {
+    width: 55px;
+    height: 4px;
+
+    background-color: var(--ouro);
+
+    border-radius: 5px;
+}
+
+
+/* ========================================
+   15. FORMULÁRIOS
+   ======================================== */
+
+.form-control,
+.form-select {
+    border: 1px solid var(--borda);
+    border-radius: 6px;
+
+    font-family: var(--fonte-texto);
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--azul);
+
+    box-shadow: 0 0 0 0.2rem rgba(30, 78, 156, 0.15);
+}
+
+.form-check-input:checked {
+    background-color: var(--terra);
+    border-color: var(--terra);
+}
+
+.form-check-input:focus {
+    border-color: var(--ouro);
+    box-shadow: 0 0 0 0.2rem rgba(251, 182, 58, 0.2);
+}
+
+
+/* ========================================
+   16. CARROSSEL
+   ======================================== */
+
+.carousel-indicators [data-bs-target] {
+    background-color: var(--terra);
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    width: 6%;
+    opacity: 1;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    width: 44px;
+    height: 44px;
+    background-color: var(--branco);
+    border: 2px solid var(--terra);
+    border-radius: 50%;
+    background-size: 45% 45%;
+    background-repeat: no-repeat;
+    background-position: center;
+    box-shadow: 0 4px 10px rgba(43, 26, 20, 0.12);
+    transition: 0.2s ease;
+}
+
+.carousel-control-prev-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%237F3F25'%3e%3cpath d='M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0z'/%3e%3c/svg%3e");
+}
+
+.carousel-control-next-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%237F3F25'%3e%3cpath d='M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e");
+}
+
+.carousel-control-prev:hover .carousel-control-prev-icon,
+.carousel-control-next:hover .carousel-control-next-icon {
+    background-color: var(--ouro);
+    border-color: var(--ouro);
+    transform: scale(1.08);
+}
+
+.carousel-control-prev:hover .carousel-control-prev-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%232B1A14'%3e%3cpath d='M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0z'/%3e%3c/svg%3e");
+}
+
+.carousel-control-next:hover .carousel-control-next-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%232B1A14'%3e%3cpath d='M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e");
+}
+
+/* ========================================
+   17. RODAPÉ
+   ======================================== */
+
+footer {
+    background-color: var(--branco);
+    color: var(--noite);
+
+    border-top: 1px solid var(--borda);
+
+    padding: 30px 0;
+}
+
+footer h5,
+footer h4 {
+    color: var(--terra);
+}
+
+footer .text-terra {
+    color: var(--terra) !important;
+}
+
+footer a {
+    color: var(--terra);
+}
+
+footer a:hover {
+    color: var(--azul);
+}
+
+footer p {
+    margin-bottom: 5px;
+}
+
+
+/* ========================================
+   18. RESPONSIVIDADE - TABLETS
+   ======================================== */
+
 @media (max-width: 991px) {
+
+    .menu-links .container {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
     .menu-link,
     .menu-link-direita,
-    .menu-dropdown summary,
-    .menu-subdropdown summary {
-        padding: 12px;
+    .menu-dropdown summary {
+        padding: 8px 10px;
     }
+
+    .menu-dropdown-content {
+        min-width: 170px;
+    }
+
 }
 
-/* Celulares */
+
+/* ========================================
+   19. RESPONSIVIDADE - CELULARES
+   ======================================== */
+
 @media (max-width: 600px) {
-    .menu-links .container {
-        flex-direction: column;
-        align-items: stretch !important;
+
+    body {
+        font-size: 15px;
     }
 
-    .menu-dropdown-content,
+    header {
+        padding: 35px 15px !important;
+    }
+
+    header h1 {
+        font-size: 2rem;
+    }
+
+    header p {
+        font-size: 1rem;
+    }
+
+    .menu-links .container {
+        align-items: flex-start !important;
+    }
+
+    .menu-links .container > div {
+        flex-wrap: wrap;
+        gap: 5px !important;
+    }
+
+    .menu-link,
+    .menu-link-direita,
+    .menu-dropdown summary {
+        font-size: 14px;
+    }
+
     .menu-subcontent {
         position: static;
+        margin-left: 10px;
+
         box-shadow: none;
-        border: none;
-        padding-left: 15px;
     }
-}
 
-.menu-links .container {
-    justify-content: flex-start;
-}
+    .card-publicacao {
+        padding: 16px;
+    }
 
-.menu-link-direita {
-    margin-left: auto;
+    .conteudo-texto {
+        font-size: 15px;
+    }
+
+    footer {
+        text-align: center;
+    }
+
 }
