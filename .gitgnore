@@ -1,6 +1,6 @@
 #lista de arquivos e pastas que não devem ser versionados pelo Git
 
-# Pasta gerada automaticamente pelo Hugo (o Netlify cria a dele)
+# Pasta gerada automaticamente pelo Hugo
 /public/
 
 # Arquivos temporários de processamento de imagens/CSS do Hugo
